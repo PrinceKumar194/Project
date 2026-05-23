@@ -1,0 +1,60 @@
+[
+    {
+        "id": 1,
+        "name": "Double Chicken Burger",
+        "price": "&#8377;399",
+        "image": "burger.png"
+
+
+    },
+
+    {
+        "id":2,
+        "name": "Fried chicken",
+        "price": "&#8377;199",
+        "image": "chicken-leg.png"
+       
+    },
+
+    {
+        "id":3,
+        "name":"Masala Dosha",
+        "price":"&#8377;89",
+        "image":"masala-dosha.png"    
+    },
+
+    {
+        "id":4,
+        "name":"Veg Noodles",
+        "price":"&#8377;150",
+        "image":"veg-noodles.png"
+    },
+
+    {
+        "id":5,
+        "name":"Samosa",
+        "price":"&#8377;15",
+        "image":"samosa.png"
+    },
+
+    {
+        "id":6,
+        "name":"Butter Naan",
+        "price":"&#8377;60",
+        "image":"Naan.png"
+    },
+    {
+        "id":7,
+        "name":"Pizza",
+        "price":"&#8377;499",
+        "image":"Pizza.png"
+    },
+
+    {
+        "id":8,
+        "name":"Spring Roll",
+        "price":"&#8377;179",
+        "image":"spring-roll.png"
+    }
+   
+]
